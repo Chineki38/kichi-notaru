@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kichi Notaru, n° 5 de la Royal Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Big+Shoulders+Display:wght@700;900&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0c1210;--zone:#121c18;--haut:#1a2822;--trait:#30443b;--txt:#e9ece6;--doux:#a9b8af;--rouge:#c4232f;--vif:#ff7a78;--titre:"Big Shoulders Display","Arial Narrow",Impact,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--titre);line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,54px);font-weight:900}
+h3{font-size:27px;font-weight:700;margin-bottom:12px}
+p{margin:0 0 1em;max-width:68ch}p:last-child{margin-bottom:0}
+ul{margin:0;padding-left:20px}li{margin:.45em 0;max-width:66ch}li::marker{color:var(--vif)}
+b{font-weight:700;color:#fff}
+.w{max-width:1160px;margin:auto;padding:0 clamp(18px,4vw,40px)}
+section{padding:clamp(48px,7vw,84px) 0}
+.z{background:var(--zone)}
+.cote{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px 56px}
+.cote>h2{position:sticky;top:90px;align-self:start}
+.deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 56px}
+.deux h2,.tete{margin-bottom:24px}
+.intro{color:var(--doux);font-size:18px;margin:-10px 0 32px}
+:focus-visible{outline:3px solid var(--vif);outline-offset:3px}
+/* haut */
+header{position:relative;overflow:hidden;background:#0a100e}
+header .w{position:relative;min-height:min(640px,86vh);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:20px}
+h1{font-weight:900;font-size:clamp(68px,12.5vw,176px);line-height:.82;letter-spacing:-.01em}
+header p{font-size:21px;margin-top:26px;color:var(--txt)}
+header svg{width:100%;height:100%;max-height:640px;display:block;align-self:end}
+/* menu */
+nav{position:sticky;top:0;z-index:5;background:var(--rouge)}
+nav .w{display:flex;overflow-x:auto;scrollbar-width:none}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:14px 13px;flex:none}
+nav a:first-child{margin-left:-13px}nav a:hover{background:#0003}
+/* objectifs : un terrain en trois tiers */
+.terrain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--trait);border-radius:4px}
+.terrain>div{padding:28px 26px}.terrain>div+div{border-left:2px solid var(--trait)}
+.amb{margin-top:44px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:12px 56px}
+.amb p{font-size:20px}
+/* lore */
+.perso{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.perso article{background:var(--haut);border-radius:6px;padding:26px}
+.perso .chef{grid-column:1/-1;background:var(--rouge);display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:12px 40px}
+.chef h3{font-size:42px;font-weight:900}.chef b{color:#fff}
+.role{color:var(--doux);margin-bottom:10px}.chef .role{color:#ffe2e0}
+.frise{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;border-top:2px solid var(--trait)}
+.frise li{margin:0;padding-top:20px;position:relative}
+.frise li:before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--vif)}
+.tab{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:680px}
+th,td{text-align:left;vertical-align:top;padding:15px 18px 15px 0;border-bottom:1px solid var(--trait)}
+thead th{color:var(--doux);font-weight:600;font-size:15px}
+tbody th{font:700 23px/1.1 var(--titre);width:190px}
+.bloc{margin-top:56px}
+/* regles */
+.regles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:36px 48px}
+.sanc{color:var(--vif);font-weight:600;font-size:16px;margin-top:10px}
+/* entrainement */
+.carte{background:var(--haut);border-radius:8px;padding:clamp(22px,4vw,44px);min-height:330px;display:flex;flex-direction:column}
+#q{font:700 clamp(27px,4vw,42px)/1.08 var(--titre);margin:12px 0 22px;max-width:26ch}
+#rep{font-size:18px;margin-bottom:24px}
+.info{color:var(--doux);font-size:15px;margin:0}
+.rang{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+#cats{margin:0 0 18px}
+button{font:600 16px Archivo,sans-serif;min-height:46px;padding:9px 20px;border-radius:5px;border:1px solid var(--trait);background:transparent;color:var(--txt);cursor:pointer}
+button:hover{border-color:var(--doux)}
+button[aria-pressed=true]{background:var(--txt);color:#0c1210;border-color:var(--txt)}
+button.fort{background:var(--rouge);border-color:var(--rouge);color:#fff}button.fort:hover{background:#a91b26}
+[hidden]{display:none!important}
+.champ{margin-bottom:26px}
+label{display:block;font-weight:700;margin-bottom:4px}
+.champ span{display:block;color:var(--doux);font-size:16px;margin-bottom:8px}
+textarea{width:100%;min-height:84px;font:16px/1.5 Archivo,sans-serif;padding:12px;border:1px solid var(--trait);border-radius:5px;background:var(--bg);color:var(--txt);resize:vertical}
+@media(max-width:860px){
+ .cote,.amb,.perso .chef{grid-template-columns:minmax(0,1fr)}.cote>h2{position:static}
+ .terrain{grid-template-columns:minmax(0,1fr)}.terrain>div+div{border-left:0;border-top:2px solid var(--trait)}
+ .frise{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid var(--trait);gap:26px}
+ .frise li{padding:0 0 0 22px}.frise li:before{top:6px;left:-8px}
+ header .w{grid-template-columns:minmax(0,1fr);padding-top:44px;gap:28px}header svg{height:auto;max-height:340px}
+ table{min-width:0}table,tbody,tr,th,td{display:block}thead{display:none}tbody th{width:auto;padding:22px 0 8px;border:0}td{padding:0 0 10px;border:0}td:last-child{padding-bottom:22px;border-bottom:1px solid var(--trait)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,#train{display:none}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<div><h1>KICHI NOTARU</h1><p>Numéro 5, défenseur central<br>Royal Academy</p></div>
+<svg viewBox="0 0 520 600" preserveAspectRatio="xMidYMax meet" role="img" aria-label="La surface de réparation vue de dessus, avec le numéro 5 devant le but">
+<g fill="none" stroke="#3d584c" stroke-width="3"><path d="M0 560H520M50 560V210H470V560M150 560V430H370V560M110 210a165 130 0 0 1 300 0"/></g>
+<g stroke="#2a3d35" stroke-width="2"><path d="M190 560v34h140v-34M210 560v34M230 560v34M250 560v34M270 560v34M290 560v34M310 560v34M190 577h140" fill="none"/></g>
+<text x="260" y="520" text-anchor="middle" font-family="Big Shoulders Display,Arial Narrow,Impact,sans-serif" font-weight="900" font-size="500" fill="#c4232f">5</text>
+</svg>
+</div></header>
+<nav aria-label="Sections"><div class="w"><a href="#fiche">Sa fiche</a><a href="#objectifs">Objectifs</a><a href="#minute">Se présenter</a><a href="#royal">Royal Academy</a><a href="#persos">Personnages</a><a href="#ecoles">Lycées</a><a href="#regles">Règles à part</a><a href="#pieges">Questions pièges</a><a href="#train">S'entraîner</a></div></nav>
+<main>
+<section id="fiche"><div class="w cote"><h2>Histoire</h2><div><p>Kichi Notaru a grandi dans une famille ordinaire où le football occupait une place importante. Depuis son plus jeune âge, il aimait passer du temps sur les terrains avec ses amis. Contrairement à beaucoup de jeunes joueurs, il n'a jamais vraiment été attiré par les buts ou les gestes spectaculaires. Il préférait observer le jeu, comprendre les déplacements et empêcher les adversaires de prendre l'avantage.</p><p>C'est naturellement qu'il s'est tourné vers le poste de défenseur central.</p><p>Au fil des années, Kichi a compris que défendre ne consistait pas simplement à récupérer le ballon ou à effectuer des tacles. Il fallait savoir anticiper, communiquer avec ses coéquipiers et garder son calme même lorsque l'équipe était sous pression. Il a progressivement développé un style de jeu basé sur le placement, la lecture du jeu et la solidité défensive.</p><p>Avec le temps, il a commencé à prendre son rôle de plus en plus au sérieux. Il supportait difficilement les erreurs évitables et cherchait constamment à améliorer ses capacités. Cependant, il savait qu'il lui restait encore beaucoup à apprendre.</p><p>C'est finalement vers la Royal Academy qu'il décida de se tourner. La réputation de l'établissement, son organisation stricte et ses exigences sportives correspondaient à ce qu'il recherchait. Il savait que rejoindre cette institution ne serait pas facile et qu'il devrait constamment faire ses preuves pour conserver sa place.</p><p>Dès son arrivée, Kichi découvrit un environnement où la discipline et la performance occupaient une place essentielle. Chaque joueur devait démontrer sa valeur et respecter les exigences de l'établissement.</p><p>Pour lui, cette nouvelle étape représentait une occasion de progresser, mais également de montrer qu'un défenseur pouvait être aussi important qu'un attaquant.</p><p>Aujourd'hui, Kichi souhaite devenir un élément fiable de la défense de la Royal Academy. Il ne cherche pas nécessairement à être le joueur le plus remarqué sur le terrain. Son ambition est simple : être celui sur qui ses coéquipiers peuvent compter lorsque la situation devient difficile.</p></div></div></section>
+<section class="z"><div class="w deux"><div><h2>Caractère</h2><p>Kichi Notaru est quelqu'un de calme, sérieux et observateur. Il préfère réfléchir avant d'agir et ne parle pas forcément beaucoup, surtout avec les personnes qu'il ne connaît pas. Sur le terrain, il se montre concentré et discipliné, prenant son rôle défensif très au sérieux.</p><p>Il possède un certain esprit de compétition et supporte difficilement les erreurs qu'il aurait pu éviter. Malgré cela, il sait reconnaître ses torts et accepter les remarques pour progresser. Il accorde beaucoup d'importance à la confiance et à la solidarité entre coéquipiers.</p><p>Même s'il peut parfois paraître froid au premier abord, Kichi reste quelqu'un de loyal sur qui ses proches peuvent compter.</p></div><div><h2>Apparence</h2><p>Kichi possède une apparence plutôt imposante pour son âge. Il a les cheveux courts et foncés, un regard sérieux ainsi qu'une cicatrice visible sur le visage qui lui donne un air assez dur.</p><p>Il porte généralement l'uniforme de la Royal Academy avec une certaine sobriété. Sur le terrain, il joue avec le numéro 5 et adopte une posture défensive, toujours attentif aux mouvements de ses adversaires.</p></div></div></section>
+<section><div class="w cote"><h2>Motivations</h2><div><h3>Pourquoi fait-il du football ?</h3><p>Kichi Notaru pratique le football avant tout parce qu'il aime le travail d'équipe et le sentiment de pouvoir compter sur les autres. Depuis son enfance, il a toujours apprécié le fait de jouer avec ses amis et de progresser à leurs côtés.</p><p>Il a choisi le poste de défenseur central car il préfère protéger son équipe plutôt que chercher à marquer des buts. Pour lui, empêcher un adversaire de marquer est tout aussi important que de réussir une action offensive.</p><p>Il souhaite également se dépasser, apprendre de ses erreurs et devenir un joueur sur lequel ses coéquipiers peuvent réellement compter. Le football représente pour lui un moyen de développer sa discipline, sa confiance et son esprit d'équipe.</p></div></div></section>
+<section class="z" id="objectifs"><div class="w"><h2 class="tete">Objectifs</h2>
+<div class="terrain"><div><h3>Court terme</h3><ul><li>Trouver sa place au sein de l'équipe de la Royal Academy.</li><li>Apprendre à connaître ses nouveaux coéquipiers et créer une bonne entente.</li><li>Améliorer son placement et sa lecture du jeu.</li><li>Gagner la confiance de ses coéquipiers grâce à ses performances défensives.</li></ul></div><div><h3>Moyen terme</h3><ul><li>Devenir un titulaire régulier en défense centrale.</li><li>Développer une meilleure communication avec les autres défenseurs.</li><li>Apprendre à mieux gérer les situations difficiles pendant les matchs.</li><li>Participer à la progression collective de l'équipe et aider les joueurs moins expérimentés.</li></ul></div><div><h3>Long terme</h3><ul><li>Devenir l'un des piliers de la défense de la Royal Academy.</li><li>Développer une véritable complicité avec ses partenaires défensifs.</li><li>Remporter des compétitions importantes avec son équipe.</li><li>Devenir un défenseur reconnu pour sa fiabilité, sa discipline et son intelligence de jeu.</li></ul></div></div>
+<div class="amb"><h3>Ambition personnelle</h3><div><p>Kichi ne cherche pas forcément à devenir le joueur le plus populaire ou le plus impressionnant. Il souhaite simplement devenir un défenseur dont ses coéquipiers se souviendront comme quelqu'un qui n'a jamais abandonné et sur qui ils ont toujours pu compter.</p></div></div></div></section>
+
+<section id="minute"><div class="w cote"><h2>Te présenter en une minute</h2><div>
+<p>Ne le récite pas. Garde l'ordre des idées et dis-le avec tes mots.</p>
+<ul>
+<li><b>Qui :</b> Kichi Notaru, défenseur central, numéro 5 à la Royal Academy.</li>
+<li><b>D'où il vient :</b> une famille ordinaire où le football comptait. Il jouait avec ses amis et préférait lire le jeu plutôt que marquer.</li>
+<li><b>Comment il joue :</b> placement, anticipation, calme sous la pression, communication.</li>
+<li><b>Pourquoi la Royal :</b> l'organisation stricte et l'exigence. Il sait qu'il devra faire ses preuves sans arrêt pour garder sa place.</li>
+<li><b>Son défaut :</b> il paraît froid et supporte mal les erreurs évitables, mais il reconnaît ses torts.</li>
+<li><b>Ce qu'il veut :</b> être celui sur qui l'équipe compte quand ça devient difficile.</li>
+</ul></div></div></section>
+
+<section class="z" id="royal"><div class="w"><h2 class="tete">Le lore, version courte</h2>
+<ol class="frise">
+<li><h3>Il y a 50 ans</h3><p>Raimon domine tout. Ses onze joueurs doivent représenter le Japon au Football Frontier International (FFI).</p></li>
+<li><h3>Le dernier vol</h3><p>Panne mécanique une heure après le décollage. L'avion tombe dans l'océan. Aucun survivant, épave jamais retrouvée.</p></li>
+<li><h3>La chute</h3><p>Le Japon joue le FFI sans équipe. L'argent part, les aides de l'État s'arrêtent, les clubs doivent se regrouper.</p></li>
+<li><h3>Aujourd'hui</h3><p>Le football est mal vu, presque un gouffre financier. Des clubs disparaissent sans explication et des rumeurs parlent d'organisations dans l'ombre.</p></li>
+</ol>
+<div class="bloc deux"><div><h3>Ton école : la Royal Academy</h3><ul>
+<li>Créée par des investisseurs et dirigeants pour former une <b>élite</b>, sur un modèle <b>militaire</b> : hiérarchie, discipline, sélection.</li>
+<li>Elle étudie ses adversaires et joue sur leurs <b>faiblesses psychologiques</b>. Forte, mais très critiquée.</li>
+<li>Elle a connu un <b>déclin</b> : discipline relâchée, résultats irréguliers.</li>
+<li>Le <b>Commandant K.</b> l'a reprise en main. Aucune place n'est acquise, même pour un titulaire.</li>
+<li>Elle n'a <b>pas encore</b> retrouvé toute sa grandeur : c'est le travail de ta génération.</li>
+</ul></div><div><h3>Les deux techniques interdites</h3><ul>
+<li><b>Manchot Empereur n° 1 :</b> un tir individuel, très dur pour le corps de celui qui l'utilise.</li>
+<li><b>Morsure Sauvage :</b> une technique agressive et dangereuse.</li>
+<li>Remises en service par le Commandant K., avec une limite : <b>trois utilisations au maximum par match</b>.</li>
+<li>D'autres entraîneurs les dénoncent. Pour lui, la seule question est de savoir si elles font gagner.</li>
+</ul></div></div></div></section>
+
+<section id="persos"><div class="w"><h2 class="tete">Les personnages à connaître</h2>
+<p class="intro">Dans tout le lore, seuls deux personnages ont un nom. Les autres sont des rôles, laissés mystérieux.</p>
+<div class="perso">
+<article class="chef"><div><h3>Katsuro Akuma</h3><p class="role">Le Commandant K., dirige la Royal Academy</p></div><div><p>Ton supérieur, le nom à ne surtout pas oublier. Personne ne connaît ses origines ni comment il est arrivé à ce poste. Il a renforcé la sélection, les entraînements et la hiérarchie.</p><p>Pour lui, un match se gagne aussi par la préparation, l'anticipation et les failles de l'adversaire. Il supervise de loin : il n'est pas à tous les matchs.</p></div></article>
+<article><h3>Shin Yuugara</h3><p class="role">Capitaine du Raimon légendaire</p><p>Attaquant d'exception, disparu dans l'accident il y a 50 ans. Tout le Japon a longtemps cherché son successeur.</p></article>
+<article><h3>L'ancien entraîneur d'Occulte</h3><p class="role">Sans nom dans le lore</p><p>Resté seul pour sauver son académie. Il a demandé l'aide de la Royal et accepté toutes les conditions du Commandant K.</p></article>
+<article><h3>L'entraîneur de Nagumohara</h3><p class="role">Sans nom, passé inconnu</p><p>Arrivé un jour sans qu'on l'appelle. Il a relancé un club qui n'avait même plus de terrain.</p></article>
+</div></div></section>
+
+<section class="z" id="ecoles"><div class="w"><h2 class="tete">Les autres lycées</h2>
+<div class="tab"><table><thead><tr><th>Lycée</th><th>À retenir</th><th>Avec la Royal ou les autres</th></tr></thead><tbody>
+<tr><th>Académie Occulte</th><td>Joue sur la peur, le paranormal et les superstitions. Fermée après un match interrompu et un scandale national.</td><td><b>Sous l'autorité de la Royal</b>, qui a payé sa reconstruction. Ce n'est pas une partenaire : certains joueurs le vivent comme une humiliation.</td></tr>
+<tr><th>Raimon</th><td>Ancienne légende, aujourd'hui classée parmi les équipes les plus faibles. Il lui reste de l'argent et des installations.</td><td>Héberge le club de Kirkwood.</td></tr>
+<tr><th>Kirkwood</th><td>A profité de la chute de Raimon pour devenir l'une des équipes les plus fortes, mais n'a plus d'argent.</td><td>Installé chez Raimon, avec son identité, ses joueurs et ses ambitions à lui.</td></tr>
+<tr><th>Nagumohara</th><td>Club presque mort, son terrain était passé au baseball. Renaît grâce à l'entraîneur inconnu.</td><td>Rival d'entraînement de Northbright, son voisin. Il perd souvent, mais progresse.</td></tr>
+<tr><th>Northbright</th><td>S'entraîne sur la plage : endurance, résistance, persévérance.</td><td>Rivalité saine avec Nagumohara, sans haine.</td></tr>
+<tr><th>Mary Times Memorial</th><td>Mer, surf, musique, Fête de la Mer. Jeu improvisé, rythmé par les milieux de terrain.</td><td>Philosophie opposée à celle de la Baie des Pirates, sans rivalité pour l'instant.</td></tr>
+<tr><th>Baie des Pirates</th><td>Lycée en forme de galion, avec son bar, le Kraken Doré. Observe, trouve la faille, frappe. Aime l'argent.</td><td>Dirigée par un capitaine. Le poste est ouvert à un joueur.</td></tr>
+</tbody></table></div></div></section>
+
+<section id="regles"><div class="w"><h2 class="tete">Les règles qu'on ne voit pas partout</h2>
+<p class="intro">Celles qui sont propres à un serveur de foot et de lycée, ou plus précises qu'ailleurs.</p>
+<div class="regles">
+<div><h3>Savoir perdre est une règle</h3><p>Le Lose RP a son propre article. Tu acceptes la défaite, tu en fais une progression ou une rivalité. Contester chaque résultat en HRP est interdit.</p><p class="sanc">Rappel à l'ordre, puis avertissement</p></div>
+<div><h3>Le taunt est encadré</h3><p>Provoquer un rival en RP est permis. Pas d'attaque personnelle, pas d'acharnement, et tu arrêtes dès que le staff intervient.</p><p class="sanc">Rappel, avertissement, mute, puis ban d'un jour</p></div>
+<div><h3>Les matchs ont leurs règles</h3><p>Interdit de saboter un match, de l'interrompre sans arrêt pour du HRP ou de refuser une décision. L'arbitrage se respecte.</p><p class="sanc">Avertissement, puis ban de 3 jours selon la gravité</p></div>
+<div><h3>On ne change pas d'équipe comme ça</h3><p>Un transfert se construit sur plusieurs scènes, avec une raison RP et l'accord des responsables. Vouloir rejoindre ses amis est une raison HRP : ça peut être refusé.</p><p class="sanc">Refus, annulation, avertissement en cas d'abus</p></div>
+<div><h3>La vie au lycée compte</h3><p>Réunions, cours, entraînements, événements. Ignorer volontairement le fonctionnement des établissements est interdit.</p><p class="sanc">Rappel, avertissement, puis ban de 3 jours si récidive</p></div>
+<div><h3>Une scène void n'a jamais existé</h3><p>Si le staff annule une scène, tu ne la continues pas et tu ne réutilises rien de ce que tu y as appris.</p><p class="sanc">Avertissement, puis ban de 3 jours selon la gravité</p></div>
+<div><h3>Cacher un bug est aussi une faute</h3><p>Tu arrêtes de t'en servir et tu le signales. Il n'y a pas d'avertissement avant.</p><p class="sanc">Ban de 7 jours directement</p></div>
+<div><h3>Le suivi RP vient d'un MJ</h3><p>C'est un fil privé pour suivre ton histoire. Tu peux y répondre, mais tu ne peux pas l'ouvrir toi-même.</p></div>
+</div>
+<div class="bloc"><h3>Les classiques, juste pour les sanctions</h3><ul>
+<li><b>Métagaming :</b> avertissement, puis ban de 7 jours.</li>
+<li><b>Fear RP et powergaming :</b> avertissement, puis ban de 3 jours en cas de récidive.</li>
+<li><b>Win RP :</b> rappel, avertissement, puis ban de 3 jours.</li>
+<li><b>Conflit RP réglé en HRP :</b> avertissement, mute, puis ban de 3 jours.</li>
+<li>C'est un barème : le staff peut l'adapter. Une sanction se conteste par ticket.</li></ul></div>
+</div></section>
+
+<section class="z" id="pieges"><div class="w"><h2 class="tete">Les questions qui peuvent te piéger</h2>
+<p class="intro">Ta fiche n'y répond pas encore. Décide avant l'oral et écris-le ici : c'est gardé seulement dans ton navigateur.</p>
+<div class="deux" id="champs"></div>
+<div class="bloc"><h3>Deux points à surveiller</h3><ul>
+<li><b>Les dates de la Royal sont floues.</b> Le lore la fait naître « cinquante ans après » l'accident, puis lui donne plusieurs générations et un déclin. N'annonce pas de date précise.</li>
+<li><b>Tu en sais plus que Kichi.</b> Les vraies intentions du Commandant K. ou les détails de son accord avec Occulte, c'est toi qui les as lus. Demande au douanier ce qu'un élève peut savoir : sinon, c'est du métagaming.</li></ul></div>
+</div></section>
+
+<section id="train"><div class="w"><h2 class="tete">Entraîne-toi</h2>
+<div class="rang" id="cats"></div>
+<div class="carte"><p class="info" id="info"></p><p id="q" aria-live="polite"></p><p id="rep" hidden></p>
+<div class="rang"><button class="fort" id="voir">Voir la réponse</button><button class="fort" id="su" hidden>Je savais</button><button id="revoir" hidden>À revoir</button><button id="passer">Passer</button><button id="zero" hidden>Tout recommencer</button></div></div>
+</div></section>
+</main>
+<script>
+const C=[
+["Kichi","Présente-moi ton personnage.","Kichi Notaru, défenseur central, numéro 5 à la Royal Academy. Calme, sérieux, observateur. Il préfère protéger son équipe plutôt que marquer."],
+["Kichi","Pourquoi défenseur et pas attaquant ?","Il n'a jamais été attiré par les buts ou les gestes spectaculaires. Empêcher un but compte autant pour lui que réussir une attaque."],
+["Kichi","Pourquoi la Royal Academy ?","Pour sa réputation, son organisation stricte et ses exigences. Il cherche un endroit où il doit prouver sa valeur en permanence."],
+["Kichi","Quel est son style de jeu ?","Placement, lecture du jeu, solidité. Il anticipe, communique et garde son calme."],
+["Kichi","Quels sont ses défauts ?","Il parle peu, peut paraître froid et supporte mal les erreurs évitables. Il sait quand même reconnaître ses torts."],
+["Kichi","Tu fais une erreur et l'équipe perd. Comment réagit-il ?","Il s'en veut, mais il reconnaît sa faute, accepte les remarques et travaille dessus. C'est aussi du Lose RP."],
+["Kichi","Que veut-il à court terme ?","Trouver sa place, connaître ses coéquipiers, améliorer son placement et gagner leur confiance par ses performances."],
+["Kichi","Et à moyen terme ?","Être titulaire régulier en défense centrale, mieux communiquer avec les défenseurs, gérer les moments difficiles et aider les moins expérimentés."],
+["Kichi","Et à long terme ?","Devenir un pilier de la défense, gagner des compétitions importantes et être reconnu pour sa fiabilité, sa discipline et son intelligence de jeu."],
+["Kichi","Veut-il devenir célèbre ?","Pas forcément. Il veut qu'on se souvienne de lui comme de quelqu'un qui n'a jamais abandonné et sur qui on pouvait compter."],
+["Lore","Qui dirige la Royal Academy ?","Katsuro Akuma, appelé le Commandant K. Son passé est inconnu."],
+["Lore","Sur quel modèle fonctionne la Royal ?","Un modèle militaire : hiérarchie, discipline, sélection. Chaque joueur doit mériter sa place."],
+["Lore","Pourquoi la Royal est-elle critiquée ?","Elle exploite les faiblesses psychologiques, les rivalités et les informations sur ses adversaires, et utilise des techniques interdites."],
+["Lore","Cite les deux techniques interdites.","La Morsure Sauvage et le Manchot Empereur n° 1. Trois utilisations au maximum par match."],
+["Lore","Qu'est-il arrivé au Raimon légendaire ?","Leur avion s'est abîmé dans l'océan il y a 50 ans, une heure après le décollage, en route pour le FFI. Aucun survivant, épave introuvable."],
+["Lore","Qui était Shin Yuugara ?","L'attaquant et capitaine du Raimon légendaire, mort dans l'accident."],
+["Lore","Que veut dire FFI ?","Football Frontier International. Le Japon devait y envoyer uniquement des joueurs de Raimon."],
+["Lore","Quel lien y a-t-il entre la Royal et Occulte ?","Occulte est placée sous l'autorité de la Royal, qui a financé sa renaissance. Royal commande, Occulte obéit."],
+["Lore","Pourquoi Occulte avait-elle fermé ?","Sa pression psychologique est allée trop loin pendant un match, qui a été interrompu. Scandale, perte des soutiens, puis plus d'équipe."],
+["Lore","Pourquoi Kirkwood est-il chez Raimon ?","Kirkwood est très fort mais n'a plus d'argent. Raimon est faible mais garde des moyens et des installations. Les deux clubs restent distincts."],
+["Lore","Comment le football est-il vu aujourd'hui ?","Mal. Beaucoup y voient un gouffre financier, et ceux qui jouent encore sont parfois regardés avec méfiance."],
+["Lore","Quels lycées sont rivaux d'entraînement ?","Nagumohara et Northbright. Une rivalité pour progresser, sans haine."],
+["Lore","Quel lycée ressemble à un galion ?","La Baie des Pirates. Son bar s'appelle le Kraken Doré."],
+["Règles","Ton équipe perd un match serré. Que fais-tu ?","J'accepte et je m'en sers en RP : remise en question, entraînement, rivalité. Je ne conteste pas en HRP."],
+["Règles","Un ami joue dans une autre équipe. Peux-tu le rejoindre ?","Pas pour cette raison, elle est HRP. Il faut une évolution RP sur plusieurs scènes et passer par la procédure."],
+["Règles","Jusqu'où peux-tu provoquer un adversaire ?","Dans une rivalité RP, sans insulte personnelle ni acharnement. Si le staff intervient, j'arrête."],
+["Règles","Tu trouves un bug pendant un match. Que fais-tu ?","J'arrête de l'utiliser et je le signale au staff. L'exploiter ou le cacher, c'est 7 jours de ban directement."],
+["Règles","Le staff annule une scène où tu as appris un secret.","C'est void : la scène n'a jamais eu lieu, donc Kichi ne connaît pas ce secret."],
+["Règles","Un joueur t'énerve pendant une scène. Que fais-tu ?","Je continue ma scène calmement et j'ouvre un ticket ensuite. Pas de dispute dans les salons HRP."],
+["Règles","Tu apprends en vocal Discord où est un rival. Tu y vas ?","Non, c'est du métagaming. Avertissement, puis 7 jours de ban."],
+["Règles","Tu tacles un adversaire. Comment éviter le powergaming ?","Je tente l'action, je n'impose pas le résultat. L'autre doit pouvoir réagir, et je reste dans les capacités de Kichi."],
+["Règles","L'arbitre siffle contre toi à tort. Que fais-tu ?","Je respecte la décision pendant le match. Si besoin, je conteste calmement après, par ticket et avec des preuves."]];
+const P=[
+["cicatrice","D'où vient ta cicatrice ?","Elle se voit, c'est presque sûr qu'on te le demandera."],
+["age","Quel âge as-tu, et en quelle classe es-tu ?","Ta fiche dit seulement « pour son âge »."],
+["famille","Que pense ta famille du football ?","Il compte chez toi, alors que beaucoup de Japonais le voient mal aujourd'hui."],
+["methodes","Que penses-tu des méthodes du Commandant K. ?","Tu es loyal et discipliné, mais la Royal déstabilise ses adversaires. Obéis-tu à tout ?"],
+["occulte","Comment traites-tu les joueurs d'Occulte ?","La Royal les considère comme inférieurs. Et toi, qui tiens à la solidarité ?"],
+["banc","Que fais-tu si tu perds ta place de titulaire ?","À la Royal, aucune place n'est acquise."]];
+const $=i=>document.getElementById(i),lit=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},ecrit=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+let sues=lit("kichi-sues",[]),notes=lit("kichi-notes",{}),cat="Tout",cur=null;
+if(!Array.isArray(sues))sues=[];
+for(const[id,t,a]of P){const d=document.createElement("div");d.className="champ";d.innerHTML=`<label for="n-${id}">${t}</label><span>${a}</span><textarea id="n-${id}"></textarea>`;const x=d.querySelector("textarea");x.value=notes[id]||"";x.oninput=()=>{notes[id]=x.value;ecrit("kichi-notes",notes)};$("champs").append(d)}
+const liste=()=>C.filter(c=>cat=="Tout"||c[0]==cat),reste=()=>liste().filter(c=>!sues.includes(c[1]));
+function tire(){let r=reste();if(r.length>1)r=r.filter(c=>c!==cur);cur=r[Math.floor(Math.random()*r.length)]||null;montre(false)}
+function montre(v){const n=liste().length;$("info").textContent=`${n-reste().length} sues sur ${n}`;$("q").textContent=cur?cur[1]:"Tu les sais toutes.";$("rep").textContent=cur?cur[2]:"";$("rep").hidden=!v;$("voir").hidden=v||!cur;$("su").hidden=$("revoir").hidden=!v;$("passer").hidden=v||!cur;$("zero").hidden=reste().length==n}
+for(const c of["Tout","Kichi","Lore","Règles"]){const b=document.createElement("button");b.textContent=c;b.setAttribute("aria-pressed",c==cat);b.onclick=()=>{cat=c;for(const x of $("cats").children)x.setAttribute("aria-pressed",x==b);tire()};$("cats").append(b)}
+$("voir").onclick=()=>{montre(true);$("su").focus()};$("su").onclick=()=>{sues.push(cur[1]);ecrit("kichi-sues",sues);tire()};$("revoir").onclick=$("passer").onclick=tire;
+$("zero").onclick=()=>{const l=liste().map(c=>c[1]);sues=sues.filter(q=>!l.includes(q));ecrit("kichi-sues",sues);tire()};
+tire();
+</script>
+</body>
+</html>
